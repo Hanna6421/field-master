@@ -126,7 +126,7 @@
     
     <div class="container">
         <div class="last-updated">
-            <strong>Last Updated:</strong> November 22, 2025
+            <strong>Last Updated:</strong> December 30, 2026
         </div>
 
         <h2>Introduction</h2>
@@ -146,8 +146,8 @@
         <ul>
             <li><strong>What we collect:</strong> Trail camera photos you upload</li>
             <li><strong>Why we collect it:</strong> To provide AI-powered wildlife analysis and hunting insights</li>
-            <li><strong>How we use it:</strong> Images are sent to OpenAI's API for analysis, then stored in our secure storage (Supabase)</li>
-            <li><strong>Third-party sharing:</strong> Images are processed by OpenAI's GPT-4 Vision API. See <a href="https://openai.com/privacy" target="_blank">OpenAI's privacy policy</a></li>
+            <li><strong>How we use it:</strong> Images are made smaller on your phone and sent to OpenAI's API for analysis. When you are signed in, a copy is kept in our secure storage (Supabase) so you can see it on your other devices</li>
+            <li><strong>Third-party sharing:</strong> Images are processed by OpenAI's API. See <a href="https://openai.com/privacy" target="_blank">OpenAI's privacy policy</a></li>
         </ul>
 
         <h3>3. Account Information</h3>
@@ -157,7 +157,7 @@
             <li><strong>How we use it:</strong> Authentication is handled via Supabase Auth with industry-standard encryption</li>
         </ul>
 
-        <h3>4. Usage Data</h3>
+        <h3>4. Your Hunting and Fishing Data</h3>
         <ul>
             <li><strong>What we collect:</strong> Species preferences, land boundaries, map markers, AI summary requests</li>
             <li><strong>Why we collect it:</strong> To save your hunting/fishing data and provide personalized AI recommendations</li>
@@ -168,6 +168,14 @@
         <ul>
             <li><strong>What we collect:</strong> Location coordinates for weather lookups</li>
             <li><strong>Third-party sharing:</strong> Requests are proxied through our secure backend to WeatherAPI.com</li>
+        </ul>
+
+        <h3>6. Anonymous Usage Numbers</h3>
+        <ul>
+            <li><strong>What we collect:</strong> A random number created for each installation of the app, the app version, and a few moments with their time: first opening the app, days the app is opened, starting onboarding, how you heard about us, seeing the subscription page, the type of subscription (trial, monthly, annual or none), and entering the app. We also count how often each AI feature is used in total</li>
+            <li><strong>Why we collect it:</strong> To learn how many people use Field Master, which features are useful, and how people find us</li>
+            <li><strong>What we do not collect with it:</strong> Your name, email, account, location, saved spots or photos</li>
+            <li><strong>Sharing:</strong> These numbers stay on our own server. We do not sell them, share them with advertisers, or use them to track you across other apps or websites</li>
         </ul>
 
         <h2>Third-Party Services</h2>
@@ -192,11 +200,28 @@
             <li>What they receive: GPS coordinates for weather lookups (proxied through our backend)</li>
         </ul>
 
+        <h3>4. Elevation Services (Terrain)</h3>
+        <ul>
+            <li>What they receive: Our server downloads elevation files for the map area being looked at from the U.S. Geological Survey and Terrain Tiles collections (hosted by Amazon Web Services). Your name and account are not sent</li>
+        </ul>
+
+        <h3>5. Place Search</h3>
+        <ul>
+            <li>What they receive: When you type a ZIP code, town or place to find it on the map, that text is sent to your phone's own place search (Apple) or to OpenStreetMap's search service. Your name and account are not sent</li>
+        </ul>
+
+        <h3>6. Map Pictures (Esri)</h3>
+        <ul>
+            <li>Privacy Policy: <a href="https://www.esri.com/en-us/privacy/overview">https://www.esri.com/en-us/privacy/overview</a></li>
+            <li>What they receive: Your phone downloads the satellite pictures for the map area you are looking at. Your name and account are not sent</li>
+        </ul>
+
         <h2>Data Retention</h2>
         <ul>
             <li><strong>Account data:</strong> Retained as long as your account is active</li>
             <li><strong>Location history:</strong> Cached locally on your device; cloud copies retained with your account</li>
             <li><strong>Photos:</strong> Stored until you delete them or close your account</li>
+            <li><strong>Anonymous usage numbers:</strong> Not linked to your account, so they stay after an account is deleted</li>
             <li><strong>AI summaries:</strong> Retained with your account for historical reference</li>
         </ul>
 
@@ -236,6 +261,7 @@
             <li>AI hunting/fishing summaries</li>
             <li>Trail camera image analysis</li>
         </ul>
+        <p>Trail camera analysis is also limited to 500 photos per account per month. To count these limits we use your account ID, or a scrambled form of your internet address when you are not signed in.</p>
 
         <h2>Changes to This Privacy Policy</h2>
         <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date at the top of this policy. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
